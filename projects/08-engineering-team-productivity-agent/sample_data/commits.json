@@ -1,0 +1,5 @@
+[
+  {"sha":"a1","date":"2026-12-10","summary":"Add coupon validation"},
+  {"sha":"a2","date":"2026-12-10","summary":"Fix cart rounding"},
+  {"sha":"a3","date":"2026-12-09","summary":"Add browser test"}
+]

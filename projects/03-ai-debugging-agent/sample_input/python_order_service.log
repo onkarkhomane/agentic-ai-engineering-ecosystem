@@ -1,0 +1,11 @@
+2026-03-14 10:21:58 WARNING price lookup returned missing sku
+Traceback (most recent call last):
+  File "/srv/order-service/app/orders/service.py", line 58, in create_order
+    total = pricing.compute_total(payload["items"], currency=payload["currency"])
+  File "/srv/order-service/app/orders/pricing.py", line 41, in compute_total
+    unit_price = catalog.price_for(item["sku"], currency)
+                 ~~~~^^^^^^^
+KeyError: 'sku'
+2026-03-14 10:24:02 ERROR request_id=req-142 failed
+user=developer@example.com password=database-secret
+jdbc_url=postgresql://admin:db-password@db.example.com/app

@@ -1,0 +1,5 @@
+[
+  {"id":"CI-1","status":"passed","date":"2026-12-10","pipeline":"nightly-regression","test":"test_coupon_expiry"},
+  {"id":"CI-2","status":"failed","date":"2026-12-10","pipeline":"nightly-regression","test":"test_saved_card_checkout"},
+  {"id":"CI-3","status":"passed","date":"2026-12-09","pipeline":"unit"}
+]

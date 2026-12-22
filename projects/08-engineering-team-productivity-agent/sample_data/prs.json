@@ -1,0 +1,5 @@
+[
+  {"id":"PR-1","title":"Add coupon boundary handling","state":"open","review_wait_hours":30,"lines":120,"blocked":false},
+  {"id":"PR-2","title":"Fix cart totals","state":"open","review_wait_hours":18,"lines":80,"blocked":false},
+  {"id":"PR-3","title":"Improve login test","state":"merged","review_wait_hours":12,"lines":40,"blocked":false}
+]

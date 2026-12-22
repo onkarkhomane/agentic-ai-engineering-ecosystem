@@ -1,0 +1,17 @@
+{
+  "name": "Login and todo",
+  "allowed_hosts": ["127.0.0.1", "localhost"],
+  "steps": [
+    {"action": "navigate", "url": "http://127.0.0.1:8765/"},
+    {"action": "fill", "target": "#username", "value": "standard_user", "timeout": 3000},
+    {"action": "fill", "target": "#password", "value": "${TEST_PASSWORD}", "timeout": 3000},
+    {"action": "click", "target": "#login", "timeout": 3000},
+    {"action": "validate_text", "target": "#status", "value": "Welcome standard_user", "timeout": 3000},
+    {"action": "fill", "target": "#todo", "value": "Buy milk", "timeout": 3000},
+    {"action": "click", "target": "#add", "timeout": 3000},
+    {"action": "validate_text", "target": "#items", "value": "Buy milk", "timeout": 3000},
+    {"action": "screenshot", "name": "todo-added"},
+    {"action": "click", "target": "#logout", "timeout": 3000},
+    {"action": "validate_visible", "target": "#login", "timeout": 3000}
+  ]
+}

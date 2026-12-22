@@ -1,0 +1,4 @@
+[
+  {"id":"CHK-213","title":"3-D Secure challenge for saved cards","state":"open","blocked":true,"blocked_reason":"Waiting for payment gateway sandbox credentials","blocked_since":"2026-12-07T10:00:00Z","priority":"high"},
+  {"id":"CHK-220","title":"Coupon expiry boundary","state":"open","blocked":false,"priority":"medium"}
+]

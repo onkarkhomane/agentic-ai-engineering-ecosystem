@@ -1,0 +1,12 @@
+diff --git a/app/routes/users.py b/app/routes/users.py
+--- a/app/routes/users.py
++++ b/app/routes/users.py
+@@ -38,8 +38,11 @@ def login(username, password):
++    print("login attempt", username, password)
++    AWS_KEY = "AKIAIOSFODNN7EXAMPLE"
++    query = f"SELECT * FROM users WHERE username = '{username}'"
++    cursor.execute(query)
++    try:
++        return cursor.fetchone()
++    except:
++        return None

@@ -1,0 +1,29 @@
+critical_modules:
+  - shopkart.checkout
+tests:
+  - id: test_pricing_boundary
+    file: tests/test_pricing.py
+    covers:
+      - shopkart.pricing
+    symbols:
+      - line_total
+    priority: P1
+    risk_tags: [pricing]
+    duration_minutes: 0.5
+    recent_failures: 1
+  - id: test_cart_total
+    file: tests/test_cart.py
+    covers:
+      - shopkart.cart
+    symbols:
+      - cart_total
+    priority: P2
+    duration_minutes: 0.7
+  - id: test_checkout
+    file: tests/test_checkout.py
+    covers:
+      - shopkart.checkout
+    symbols:
+      - checkout
+    priority: P1
+    duration_minutes: 0.9

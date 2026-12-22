@@ -1,0 +1,9 @@
+diff --git a/sample_app/shopkart/pricing.py b/sample_app/shopkart/pricing.py
+--- a/sample_app/shopkart/pricing.py
++++ b/sample_app/shopkart/pricing.py
+@@ -3,3 +3,5 @@
+ def line_total(quantity: int, unit_price: Decimal) -> Decimal:
++    if quantity <= 0:
++        raise ValueError("quantity must be positive")
+     discount = Decimal("0.05") if quantity >= 10 else Decimal("0")
+     return unit_price * quantity * (Decimal("1") - discount)
